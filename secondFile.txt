@@ -1,10 +1,10 @@
 SecondFile Line 1
 SecondFile Line 2
-SecondFile Line 3
+SecondFile Unix 3 by git_1
 SecondFile Line 4
 SecondFile Line 5
 SecondFile Line 6
 SecondFile Line 7
 SecondFile Line 8
 SecondFile Line 9
-SecondFile Line 10
+SecondFile Updated by git_1
