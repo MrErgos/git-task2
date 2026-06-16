@@ -1,8 +1,8 @@
 Line 1! upd by git_1
 Line 2? upd by git_1
-Line 3
+Line 3 upd by folder2
 Line 4
-Line 5
+Line 5 upd by folder2
 Line 6
 Line 7
 Line 8:) upd by git_1
